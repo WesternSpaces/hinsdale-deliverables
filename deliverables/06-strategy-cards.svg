@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650">
+  <defs>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="3" dy="3" stdDeviation="5" flood-opacity="0.15"/>
+    </filter>
+    <linearGradient id="strat1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3498db"/>
+      <stop offset="100%" style="stop-color:#2980b9"/>
+    </linearGradient>
+    <linearGradient id="strat2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e67e22"/>
+      <stop offset="100%" style="stop-color:#d35400"/>
+    </linearGradient>
+    <linearGradient id="strat3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9b59b6"/>
+      <stop offset="100%" style="stop-color:#8e44ad"/>
+    </linearGradient>
+    <linearGradient id="strat4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#27ae60"/>
+      <stop offset="100%" style="stop-color:#1e8449"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="650" fill="#f0f4f8"/>
+
+  <!-- Title -->
+  <text x="450" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-weight="bold" fill="#1e3a5f">Four Strategies for Housing Solutions</text>
+  <text x="450" y="65" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#666">Lake City &amp; Hinsdale County Housing Plan</text>
+
+  <!-- Strategy 1: Policies & Incentives -->
+  <g transform="translate(25, 90)">
+    <rect width="420" height="250" rx="15" fill="white" filter="url(#cardShadow)"/>
+    <rect width="420" height="60" rx="15" fill="url(#strat1)"/>
+    <rect x="0" y="45" width="420" height="15" fill="url(#strat1)"/>
+
+    <!-- Icon -->
+    <circle cx="45" cy="30" r="22" fill="white" fill-opacity="0.2"/>
+    <text x="45" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="white">1</text>
+
+    <text x="80" y="28" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">POLICIES &amp; INCENTIVES</text>
+    <text x="80" y="48" font-family="Arial, sans-serif" font-size="12" fill="#cce5ff">Low Cost | High Impact | Quick Wins</text>
+
+    <!-- Cost indicator -->
+    <rect x="330" y="12" width="75" height="24" rx="12" fill="white" fill-opacity="0.2"/>
+    <text x="367" y="29" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white">$ LOW</text>
+
+    <!-- Actions list -->
+    <g transform="translate(20, 75)">
+      <circle cx="12" cy="12" r="6" fill="#3498db"/>
+      <text x="28" y="16" font-family="Arial, sans-serif" font-size="13" fill="#333">Fast-track permitting for affordable projects</text>
+
+      <circle cx="12" cy="42" r="6" fill="#3498db"/>
+      <text x="28" y="46" font-family="Arial, sans-serif" font-size="13" fill="#333">ADU ordinance to enable backyard units</text>
+
+      <circle cx="12" cy="72" r="6" fill="#3498db"/>
+      <text x="28" y="76" font-family="Arial, sans-serif" font-size="13" fill="#333">Short-term rental caps/regulation</text>
+
+      <circle cx="12" cy="102" r="6" fill="#3498db"/>
+      <text x="28" y="106" font-family="Arial, sans-serif" font-size="13" fill="#333">STR licensing and fee program</text>
+
+      <circle cx="12" cy="132" r="6" fill="#3498db"/>
+      <text x="28" y="136" font-family="Arial, sans-serif" font-size="13" fill="#333">Long-term lease incentives</text>
+    </g>
+
+    <!-- Outcome -->
+    <rect x="20" y="215" width="380" height="25" rx="5" fill="#e8f4fc"/>
+    <text x="210" y="233" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#2980b9">Potential: 5-15 new units + $100K Prop 123 bonus</text>
+  </g>
+
+  <!-- Strategy 2: Optimize Existing Stock -->
+  <g transform="translate(455, 90)">
+    <rect width="420" height="250" rx="15" fill="white" filter="url(#cardShadow)"/>
+    <rect width="420" height="60" rx="15" fill="url(#strat2)"/>
+    <rect x="0" y="45" width="420" height="15" fill="url(#strat2)"/>
+
+    <circle cx="45" cy="30" r="22" fill="white" fill-opacity="0.2"/>
+    <text x="45" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="white">2</text>
+
+    <text x="80" y="28" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">OPTIMIZE EXISTING STOCK</text>
+    <text x="80" y="48" font-family="Arial, sans-serif" font-size="12" fill="#ffecd2">Moderate Cost | Preserve What We Have</text>
+
+    <rect x="330" y="12" width="75" height="24" rx="12" fill="white" fill-opacity="0.2"/>
+    <text x="367" y="29" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white">$$ MED</text>
+
+    <g transform="translate(20, 75)">
+      <circle cx="12" cy="12" r="6" fill="#e67e22"/>
+      <text x="28" y="16" font-family="Arial, sans-serif" font-size="13" fill="#333">Acquire and rehabilitate existing units</text>
+
+      <circle cx="12" cy="42" r="6" fill="#e67e22"/>
+      <text x="28" y="46" font-family="Arial, sans-serif" font-size="13" fill="#333">Housing preservation fund</text>
+
+      <circle cx="12" cy="72" r="6" fill="#e67e22"/>
+      <text x="28" y="76" font-family="Arial, sans-serif" font-size="13" fill="#333">Anti-displacement protections</text>
+
+      <circle cx="12" cy="102" r="6" fill="#e67e22"/>
+      <text x="28" y="106" font-family="Arial, sans-serif" font-size="13" fill="#333">Emergency home repair program</text>
+
+      <circle cx="12" cy="132" r="6" fill="#e67e22"/>
+      <text x="28" y="136" font-family="Arial, sans-serif" font-size="13" fill="#333">Down payment assistance</text>
+    </g>
+
+    <rect x="20" y="215" width="380" height="25" rx="5" fill="#fef5ec"/>
+    <text x="210" y="233" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#d35400">Potential: 5-10 preserved/rehabilitated units</text>
+  </g>
+
+  <!-- Strategy 3: Sustainable Revenue -->
+  <g transform="translate(25, 355)">
+    <rect width="420" height="250" rx="15" fill="white" filter="url(#cardShadow)"/>
+    <rect width="420" height="60" rx="15" fill="url(#strat3)"/>
+    <rect x="0" y="45" width="420" height="15" fill="url(#strat3)"/>
+
+    <circle cx="45" cy="30" r="22" fill="white" fill-opacity="0.2"/>
+    <text x="45" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="white">3</text>
+
+    <text x="80" y="28" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">SUSTAINABLE REVENUE</text>
+    <text x="80" y="48" font-family="Arial, sans-serif" font-size="12" fill="#e8d5f0">Build Long-Term Funding Capacity</text>
+
+    <rect x="330" y="12" width="75" height="24" rx="12" fill="white" fill-opacity="0.2"/>
+    <text x="367" y="29" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white">$$ MED</text>
+
+    <g transform="translate(20, 75)">
+      <circle cx="12" cy="12" r="6" fill="#9b59b6"/>
+      <text x="28" y="16" font-family="Arial, sans-serif" font-size="13" fill="#333">Property tax mill levy (2026 ballot)</text>
+
+      <circle cx="12" cy="42" r="6" fill="#9b59b6"/>
+      <text x="28" y="46" font-family="Arial, sans-serif" font-size="13" fill="#333">Inclusionary zoning with fee-in-lieu</text>
+
+      <circle cx="12" cy="72" r="6" fill="#9b59b6"/>
+      <text x="28" y="76" font-family="Arial, sans-serif" font-size="13" fill="#333">Foundation and employer partnerships</text>
+
+      <circle cx="12" cy="102" r="6" fill="#9b59b6"/>
+      <text x="28" y="106" font-family="Arial, sans-serif" font-size="13" fill="#333">Development impact fees</text>
+
+      <circle cx="12" cy="132" r="6" fill="#9b59b6"/>
+      <text x="28" y="136" font-family="Arial, sans-serif" font-size="13" fill="#333">Local philanthropy cultivation</text>
+    </g>
+
+    <rect x="20" y="215" width="380" height="25" rx="5" fill="#f5eef8"/>
+    <text x="210" y="233" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#8e44ad">Target: $200K+/year sustainable funding</text>
+  </g>
+
+  <!-- Strategy 4: Strategic Development -->
+  <g transform="translate(455, 355)">
+    <rect width="420" height="250" rx="15" fill="white" filter="url(#cardShadow)"/>
+    <rect width="420" height="60" rx="15" fill="url(#strat4)"/>
+    <rect x="0" y="45" width="420" height="15" fill="url(#strat4)"/>
+
+    <circle cx="45" cy="30" r="22" fill="white" fill-opacity="0.2"/>
+    <text x="45" y="38" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="white">4</text>
+
+    <text x="80" y="28" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">STRATEGIC DEVELOPMENT</text>
+    <text x="80" y="48" font-family="Arial, sans-serif" font-size="12" fill="#d5f5e3">Higher Cost | Transformative Projects</text>
+
+    <rect x="330" y="12" width="75" height="24" rx="12" fill="white" fill-opacity="0.2"/>
+    <text x="367" y="29" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="white">$$$ HIGH</text>
+
+    <g transform="translate(20, 75)">
+      <circle cx="12" cy="12" r="6" fill="#27ae60"/>
+      <text x="28" y="16" font-family="Arial, sans-serif" font-size="13" fill="#333">Land acquisition and banking</text>
+
+      <circle cx="12" cy="42" r="6" fill="#27ae60"/>
+      <text x="28" y="46" font-family="Arial, sans-serif" font-size="13" fill="#333">Lake Fork site development (priority)</text>
+
+      <circle cx="12" cy="72" r="6" fill="#27ae60"/>
+      <text x="28" y="76" font-family="Arial, sans-serif" font-size="13" fill="#333">Employer housing partnerships</text>
+
+      <circle cx="12" cy="102" r="6" fill="#27ae60"/>
+      <text x="28" y="106" font-family="Arial, sans-serif" font-size="13" fill="#333">Legislative advocacy for rural areas</text>
+
+      <circle cx="12" cy="132" r="6" fill="#27ae60"/>
+      <text x="28" y="136" font-family="Arial, sans-serif" font-size="13" fill="#333">State and federal grant pursuit</text>
+    </g>
+
+    <rect x="20" y="215" width="380" height="25" rx="5" fill="#e8f8f0"/>
+    <text x="210" y="233" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#1e8449">Potential: 10-20 new development units</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="450" y="630" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#888">Combined Goal: 20-40 housing units over 10 years | 35% year-round occupancy | 70/30 owner/renter balance</text>
+</svg>

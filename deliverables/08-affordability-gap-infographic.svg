@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="wageGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#27ae60"/>
+      <stop offset="100%" style="stop-color:#1e8449"/>
+    </linearGradient>
+    <linearGradient id="priceGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e74c3c"/>
+      <stop offset="100%" style="stop-color:#c0392b"/>
+    </linearGradient>
+    <linearGradient id="gapGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f39c12"/>
+      <stop offset="100%" style="stop-color:#d35400"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" fill="#f8f9fa"/>
+
+  <!-- Header -->
+  <rect width="800" height="70" fill="#1e3a5f"/>
+  <text x="400" y="35" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="white">The Affordability Gap</text>
+  <text x="400" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#a8d4ff">Why Local Workers Can't Afford Local Homes</text>
+
+  <!-- Main comparison area -->
+  <rect x="50" y="90" width="700" height="300" rx="15" fill="white" stroke="#ddd" stroke-width="1"/>
+
+  <!-- What workers earn section -->
+  <g transform="translate(100, 120)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#27ae60">WHAT WORKERS EARN</text>
+
+    <!-- Wage bar -->
+    <rect x="0" y="20" width="200" height="180" rx="10" fill="url(#wageGrad)"/>
+    <text x="100" y="85" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-weight="bold" fill="white">$40,119</text>
+    <text x="100" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="white">Average</text>
+    <text x="100" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="white">Annual Wage</text>
+
+    <!-- Affordable home -->
+    <text x="100" y="175" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="white" fill-opacity="0.9">Can afford a home up to:</text>
+    <text x="100" y="195" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="white">~$150,000</text>
+  </g>
+
+  <!-- Gap visualization -->
+  <g transform="translate(340, 120)">
+    <text x="60" y="0" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#e67e22">THE GAP</text>
+
+    <!-- Gap arrow/bar -->
+    <rect x="40" y="20" width="40" height="180" rx="5" fill="url(#gapGrad)"/>
+
+    <!-- Gap amount -->
+    <text x="60" y="90" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="white" transform="rotate(-90, 60, 110)">$413,000</text>
+
+    <!-- Arrow pointing up -->
+    <polygon points="60,15 45,30 75,30" fill="#e67e22"/>
+  </g>
+
+  <!-- What homes cost section -->
+  <g transform="translate(440, 120)">
+    <text x="100" y="0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#c0392b">WHAT HOMES COST</text>
+
+    <!-- Price bar - taller to show it's more -->
+    <rect x="0" y="20" width="200" height="180" rx="10" fill="url(#priceGrad)"/>
+    <text x="100" y="85" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-weight="bold" fill="white">$563,000</text>
+    <text x="100" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="white">Median</text>
+    <text x="100" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="white">Home Price</text>
+
+    <!-- Income needed -->
+    <text x="100" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="white" fill-opacity="0.9">Requires income of:</text>
+    <text x="100" y="190" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="white">$150,000+/year</text>
+  </g>
+
+  <!-- Bottom stats row -->
+  <g transform="translate(50, 320)">
+    <rect width="700" height="60" rx="10" fill="#fff8e1"/>
+    <line x1="233" y1="10" x2="233" y2="50" stroke="#f39c12" stroke-width="1"/>
+    <line x1="466" y1="10" x2="466" y2="50" stroke="#f39c12" stroke-width="1"/>
+
+    <g transform="translate(0, 0)">
+      <text x="116" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#856404">Homes listed over</text>
+      <text x="116" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#d35400">$600K average</text>
+    </g>
+
+    <g transform="translate(233, 0)">
+      <text x="116" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#856404">Price increase since 2022</text>
+      <text x="116" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#d35400">+25%</text>
+    </g>
+
+    <g transform="translate(466, 0)">
+      <text x="116" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#856404">Rental vacancy rate</text>
+      <text x="116" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#d35400">0%</text>
+    </g>
+  </g>
+
+  <!-- Call to action -->
+  <rect x="50" y="410" width="700" height="70" rx="10" fill="#1e3a5f"/>
+  <text x="400" y="440" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">This is why we need a Housing Plan.</text>
+  <text x="400" y="465" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#a8d4ff">Market forces alone cannot bridge a $400,000+ affordability gap.</text>
+
+  <!-- Footer -->
+  <text x="400" y="495" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#888">Data: Lake City &amp; Hinsdale County Housing Plan 2025</text>
+</svg>

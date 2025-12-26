@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100">
+  <defs>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1e3a5f"/>
+      <stop offset="100%" style="stop-color:#2d5a87"/>
+    </linearGradient>
+    <linearGradient id="alertGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#c0392b"/>
+      <stop offset="100%" style="stop-color:#e74c3c"/>
+    </linearGradient>
+    <linearGradient id="hopeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#27ae60"/>
+      <stop offset="100%" style="stop-color:#2ecc71"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="1100" fill="#f8f9fa"/>
+
+  <!-- Header -->
+  <rect width="800" height="120" fill="url(#headerGrad)"/>
+  <text x="400" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-weight="bold" fill="white">Lake City &amp; Hinsdale County</text>
+  <text x="400" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#a8d4ff">HOUSING BY THE NUMBERS</text>
+  <text x="400" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#7bb8e0">Understanding Our Housing Emergency</text>
+
+  <!-- Section 1: The Crisis -->
+  <rect x="20" y="140" width="760" height="40" fill="url(#alertGrad)" rx="5"/>
+  <text x="400" y="167" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">THE CRISIS</text>
+
+  <!-- Big stat boxes row 1 -->
+  <g transform="translate(40, 200)">
+    <!-- Population decline -->
+    <rect width="220" height="130" fill="white" rx="10" stroke="#ddd" stroke-width="1"/>
+    <text x="110" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="#c0392b">8.2%</text>
+    <text x="110" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#555">Population Decline</text>
+    <text x="110" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#888">Since 2010</text>
+    <text x="110" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#aaa">843 → 774 residents</text>
+  </g>
+
+  <g transform="translate(290, 200)">
+    <!-- Vacant housing -->
+    <rect width="220" height="130" fill="white" rx="10" stroke="#ddd" stroke-width="1"/>
+    <text x="110" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="#c0392b">72%</text>
+    <text x="110" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#555">Housing Sits Empty</text>
+    <text x="110" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#888">Seasonal/Second Homes</text>
+    <text x="110" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#aaa">Only 380 of 1,365 occupied</text>
+  </g>
+
+  <g transform="translate(540, 200)">
+    <!-- Median home price -->
+    <rect width="220" height="130" fill="white" rx="10" stroke="#ddd" stroke-width="1"/>
+    <text x="110" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="42" font-weight="bold" fill="#c0392b">$563K</text>
+    <text x="110" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#555">Median Home Price</text>
+    <text x="110" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#888">Up 25% since 2022</text>
+    <text x="110" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#aaa">Listing: $639,500</text>
+  </g>
+
+  <!-- Big stat boxes row 2 -->
+  <g transform="translate(40, 350)">
+    <!-- Average wage -->
+    <rect width="220" height="130" fill="white" rx="10" stroke="#ddd" stroke-width="1"/>
+    <text x="110" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#e67e22">$40,119</text>
+    <text x="110" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#555">Average Local Wage</text>
+    <text x="110" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#888">Supports ~$150K home</text>
+    <text x="110" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#c0392b">$400K+ affordability gap</text>
+  </g>
+
+  <g transform="translate(290, 350)">
+    <!-- Rental vacancy -->
+    <rect width="220" height="130" fill="white" rx="10" stroke="#ddd" stroke-width="1"/>
+    <text x="110" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="#c0392b">0%</text>
+    <text x="110" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#555">Rental Vacancy Rate</text>
+    <text x="110" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#888">No Available Rentals</text>
+    <text x="110" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#aaa">Only 76 rental units exist</text>
+  </g>
+
+  <g transform="translate(540, 350)">
+    <!-- Median age -->
+    <rect width="220" height="130" fill="white" rx="10" stroke="#ddd" stroke-width="1"/>
+    <text x="110" y="45" text-anchor="middle" font-family="Georgia, serif" font-size="48" font-weight="bold" fill="#e67e22">55</text>
+    <text x="110" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#555">Median Age (Years)</text>
+    <text x="110" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#888">State Average: 37.5</text>
+    <text x="110" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#aaa">Young families priced out</text>
+  </g>
+
+  <!-- Section 2: Impact -->
+  <rect x="20" y="500" width="760" height="40" fill="#34495e" rx="5"/>
+  <text x="400" y="527" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">THE IMPACT ON OUR COMMUNITY</text>
+
+  <!-- Impact stats row -->
+  <g transform="translate(40, 560)">
+    <rect width="170" height="120" fill="#fff5f5" rx="8" stroke="#e74c3c" stroke-width="2"/>
+    <text x="85" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#c0392b">24</text>
+    <text x="85" y="65" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555">Unfilled Jobs</text>
+    <text x="85" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#888">Due to housing</text>
+    <text x="85" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#aaa">barriers</text>
+  </g>
+
+  <g transform="translate(230, 560)">
+    <rect width="170" height="120" fill="#fff5f5" rx="8" stroke="#e74c3c" stroke-width="2"/>
+    <text x="85" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#c0392b">$1M+</text>
+    <text x="85" y="65" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555">Lost Wages</text>
+    <text x="85" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#888">Annually to local</text>
+    <text x="85" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#aaa">economy</text>
+  </g>
+
+  <g transform="translate(420, 560)">
+    <rect width="170" height="120" fill="#fff5f5" rx="8" stroke="#e74c3c" stroke-width="2"/>
+    <text x="85" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#c0392b">77%</text>
+    <text x="85" y="65" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555">Say It's Critical</text>
+    <text x="85" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#888">Housing a serious</text>
+    <text x="85" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#aaa">problem</text>
+  </g>
+
+  <g transform="translate(610, 560)">
+    <rect width="170" height="120" fill="#fff5f5" rx="8" stroke="#e74c3c" stroke-width="2"/>
+    <text x="85" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="36" font-weight="bold" fill="#c0392b">~100</text>
+    <text x="85" y="65" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#555">People Leaving</text>
+    <text x="85" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#888">12% plan to move</text>
+    <text x="85" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#aaa">within 5 years</text>
+  </g>
+
+  <!-- Section 3: The Plan -->
+  <rect x="20" y="700" width="760" height="40" fill="url(#hopeGrad)" rx="5"/>
+  <text x="400" y="727" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">THE PLAN: 10-YEAR GOALS</text>
+
+  <!-- Goals boxes -->
+  <g transform="translate(40, 760)">
+    <rect width="230" height="140" fill="#e8f5e9" rx="10" stroke="#27ae60" stroke-width="2"/>
+    <text x="115" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="42" font-weight="bold" fill="#27ae60">20-40</text>
+    <text x="115" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2d5a87">New Housing Units</text>
+    <text x="115" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#555">15-30 rentals</text>
+    <text x="115" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#555">5-10 ownership</text>
+    <text x="115" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#888">For year-round residents</text>
+  </g>
+
+  <g transform="translate(290, 760)">
+    <rect width="230" height="140" fill="#e8f5e9" rx="10" stroke="#27ae60" stroke-width="2"/>
+    <text x="115" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="42" font-weight="bold" fill="#27ae60">35%</text>
+    <text x="115" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2d5a87">Year-Round Occupancy</text>
+    <text x="115" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#555">Up from 28% today</text>
+    <line x1="40" y1="110" x2="190" y2="110" stroke="#27ae60" stroke-width="8" stroke-linecap="round"/>
+    <line x1="40" y1="110" x2="93" y2="110" stroke="#1e8449" stroke-width="8" stroke-linecap="round"/>
+    <text x="45" y="130" font-family="Arial, sans-serif" font-size="10" fill="#888">Now</text>
+    <text x="175" y="130" font-family="Arial, sans-serif" font-size="10" fill="#888">Goal</text>
+  </g>
+
+  <g transform="translate(540, 760)">
+    <rect width="230" height="140" fill="#e8f5e9" rx="10" stroke="#27ae60" stroke-width="2"/>
+    <text x="115" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="42" font-weight="bold" fill="#27ae60">70/30</text>
+    <text x="115" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2d5a87">Owner/Renter Balance</text>
+    <text x="115" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#555">More rental options</text>
+    <text x="115" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#555">for workforce</text>
+    <text x="115" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#888">Currently: 80/20</text>
+  </g>
+
+  <!-- Call to action -->
+  <rect x="40" y="920" width="720" height="80" fill="#1e3a5f" rx="10"/>
+  <text x="400" y="955" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white">Working together, we can build a thriving year-round community.</text>
+  <text x="400" y="985" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#a8d4ff">Learn more at Town of Lake City or Hinsdale County offices</text>
+
+  <!-- Footer -->
+  <text x="400" y="1030" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#888">Data from Lake City &amp; Hinsdale County Housing Plan 2025</text>
+  <text x="400" y="1050" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#aaa">Based on community survey of 97 households and 22 employers</text>
+  <text x="400" y="1070" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#aaa">Funded by Colorado Department of Local Affairs</text>
+
+  <!-- Decorative mountain silhouette -->
+  <path d="M0 1100 L100 1060 L200 1080 L300 1040 L400 1085 L500 1055 L600 1075 L700 1050 L800 1070 L800 1100 Z" fill="#e8f0f5" opacity="0.5"/>
+</svg>
